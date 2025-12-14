@@ -1,0 +1,10 @@
+node_modules/
+.env
+.npmrc
+eslint.config.mjs
+
+data/*
+
+collection/apps
+collection/*.htm
+
